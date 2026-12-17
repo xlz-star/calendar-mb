@@ -1,0 +1,14 @@
+import {
+  "xlz-star/civil",
+  "moonbitlang/core/env",
+  "moonbitlang/core/encoding/utf8",
+  "moonbitlang/core/encoding/utf16",
+  "moonbitlang/core/json",
+  "moonbitlang/x/fs",
+}
+
+supported_targets = "native"
+
+options(
+  "native-stub": [ "replace.c" ],
+)

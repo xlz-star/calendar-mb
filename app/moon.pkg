@@ -1,0 +1,16 @@
+import {
+  "xlz-star/civil",
+  "local/calendar/store",
+  "moonbitlang/core/env",
+  "xlz-star/moonbow/icons",
+  "xlz-star/moonbow/kit",
+  "xlz-star/moonbow/scene",
+  "xlz-star/moonbow/ui",
+}
+
+import {
+  "moonbitlang/x/fs",
+  "xlz-star/moonbow/gpu",
+} for "wbtest"
+
+supported_targets = "native"

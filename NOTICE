@@ -1,0 +1,29 @@
+Calendar for Moonbow
+
+Based on Ray0907/gpui-calendar, revision b2d70f2d
+https://github.com/Ray0907/gpui-calendar/tree/b2d70f2d
+Copyright (c) 2026 Ray Tien. MIT license reproduced in LICENSE.
+
+This adaptation reimplements the calendar in MoonBit with Moonbow, drawing on the original interaction design, layout, color presets and version 1 file format. It adds responsive layouts and controls for week start and time format, starts with an empty calendar, and uses a separate moonbow-calendar configuration directory. No Rust application sources, screenshots, GPUI components or vendor patches are bundled.
+
+The calendar uses xlz-star/civil under the MIT license in LICENSE and
+justjavac/dialog under the MIT license in LICENSE-dialog.
+Apache-2.0 dependencies are listed below. See licenses/Apache-2.0.
+
+Direct dependencies
+  xlz-star/moonbow 0.6.0
+  moonbitlang/x 0.5.9
+
+Transitive modules
+  Milky2018/css 0.6.0, moon_skrifa 0.2.0, moon_swash 0.1.16, moon_yazi 0.1.4,
+  moon_zeno 0.1.6, svg 0.6.0, wgpu_mbt 0.16.2, windowing 0.1.2, xml 0.6.0
+  moonbit-community/clipboard 0.1.14, unicode-data 0.8.1, unicode-segmentation 0.8.1
+  moonbitstack/moonbase 0.5.1, mooncrypt 0.5.2, moonimage 0.2.1, moonrgba 0.2.1, moonzip 0.4.1
+
+Moonbow bundles Apache-2.0 adaptations of chicle, window, moon_cosmic and moon_swash, as well as Wuffs under Apache-2.0 or MIT. The icons rendered through Moonbow are Lucide (ISC) including Feather derivatives (MIT). Both notices are reproduced in licenses/Lucide.
+
+Milky2018/svg and Milky2018/css, Copyright 2026 Milky2018. Their notices, including the attribution for mizchi/css, are reproduced in licenses/svg-NOTICE and licenses/css-NOTICE.
+moonbit-community/clipboard, Copyright 2025-2026 justjavac, Apache-2.0.
+For portions of the Moonbow renderer derived from Flutter, Copyright 2013 The Flutter Authors. See the BSD terms in licenses/Flutter.
+See licenses/core-NOTICE for MoonBit Core, licenses/Unicode-3.0 for Unicode
+data and licenses/Wuffs for the Wuffs MIT license.

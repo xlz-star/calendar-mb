@@ -1,0 +1,81 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "xlz-star/civil"
+
+import {
+  "moonbitlang/x/time",
+}
+
+// Values
+pub const FirstDay : Int32 = -719162
+
+pub const LastDay : Int32 = 2932896
+
+pub fn clock(Int32, twelve? : Bool) -> String
+
+pub fn date(Int32) -> @time.PlainDate
+
+pub fn month(Int32) -> Int32
+
+pub fn pack(Array[(Int32, Int32)]) -> Array[Placement]
+
+pub fn parse_date(StringView) -> Int32?
+
+pub fn parse_stamp(String) -> Stamp?
+
+pub fn parse_time(String, twelve? : Bool) -> Int32?
+
+pub fn shift(Int32, Int32, wanted? : Int32) -> Int32
+
+pub fn today() -> Stamp raise
+
+pub fn week(Int32, Int32) -> Int32
+
+pub fn weekday(Int32) -> Int32
+
+pub fn whole_days(Int32, Int32) -> Span
+
+// Errors
+
+// Types and methods
+pub(all) enum Gesture {
+  Create
+  Move(Span)
+  Resize(Span)
+}
+pub fn Gesture::preview(Self, Slot, Slot) -> Span?
+
+pub struct Placement {
+  lane : Int32
+  count : Int32
+}
+
+#derive(Eq)
+pub(all) struct Slot {
+  day : Int32
+  minute : Int32?
+}
+pub fn Slot::same_cell(Self, Self) -> Bool
+
+#derive(Eq)
+pub(all) struct Span {
+  start : Stamp
+  end : Stamp
+  all_day : Bool
+}
+pub fn Span::last(Self) -> Int32
+pub fn Span::segment(Self, Int32) -> (Int32, Int32)?
+pub fn Span::shift(Self, Int32) -> Self
+pub fn Span::touches(Self, Int32) -> Bool
+pub fn Span::valid(Self) -> Bool
+
+#derive(Compare, Eq)
+pub(all) struct Stamp {
+  day : Int32
+  minute : Int32
+}
+pub fn Stamp::iso(Self) -> String
+pub fn Stamp::plus(Self, Int32) -> Self
+
+// Type aliases
+
+// Traits

@@ -1,0 +1,57 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "local/calendar/store"
+
+import {
+  "xlz-star/civil",
+}
+
+// Values
+pub fn directory() -> String?
+
+pub fn load(String) -> (Book, String?) raise
+
+pub let modes : Array[String]
+
+pub let names : Array[String]
+
+pub let neutrals : Array[String]
+
+pub let weekdays : Array[String]
+
+// Errors
+
+// Types and methods
+pub(all) struct Appearance {
+  mut mode : Int32
+  mut neutral : Int32
+  swatches : Array[Int32]
+}
+pub fn Appearance::conflict(Self, Int32, Int32) -> String?
+pub fn Appearance::default() -> Self
+
+pub(all) struct Book {
+  events : Array[Event]
+  visible : Array[Bool]
+  mut first : Int32
+  mut twelve : Bool
+  mut appearance : Appearance
+}
+pub fn Book::apply(Self, Event?, Event?) -> Unit
+pub fn Book::new() -> Self
+pub fn Book::next_id(Self) -> Int32
+pub fn Book::next_up(Self, @civil.Stamp) -> Event?
+pub fn Book::save(Self, String) -> Unit raise
+pub fn Book::shown(Self, Int32, Int32) -> Array[Event]
+
+#derive(Eq)
+pub(all) struct Event {
+  id : Int32
+  title : String
+  calendar : Int32
+  span : @civil.Span
+  notes : String
+}
+
+// Type aliases
+
+// Traits
