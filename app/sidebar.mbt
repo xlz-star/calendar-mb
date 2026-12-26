@@ -46,6 +46,7 @@ fn Calendar::mini_grid(
     today=self.now.day,
     adjacent=!(mode is Annual),
     outline_today=mode is Annual && self.grid_focus.is_focused(u.window),
+    window=u.window,
     foreground=t.fg,
     muted=t.muted,
     accent=t.accent,
